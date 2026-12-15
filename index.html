@@ -1,23 +1,1197 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8f5"><meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="Dali/11 is your handy, on-device file toolkit for Android and Windows. Convert files to PDF, compress photos and videos, and manage metadata.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
-  <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
-  <title>Dali/11 — Handy file tools for Android & Windows</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#007A4D">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Dali/11 is your 24/7 offline file utility counter for Android, Windows, and right in your browser. Convert 18+ formats to PDF, format 2x2 PH ID photos, compress photos to exact KB, scan receipts, strip EXIF, generate QR codes, and pack ZIPs with zero cloud uploads.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data: blob:; connect-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Dali/11 — 24/7 Offline File Counter for Web, Android &amp; Windows</title>
 </head>
 <body>
-  <header class="nav"><a class="brand" href="#top"><img src="icon.svg" alt="" width="42" height="42"><b>Dali<span>/</span>11</b></a><nav><a href="#features">What it does</a><a href="#privacy">Privacy</a><a class="nav-cta" href="#download">Get the app <span>↗</span></a></nav></header>
-  <main id="top">
-    <section class="hero"><div class="hero-copy"><div class="eyebrow"><i></i> EVERYDAY FILE TOOLS, ON YOUR DEVICE</div><h1>Get the little<br>file jobs <em>done.</em></h1><p>Make PDFs, shrink photos and videos, and clean up image details — all in one simple app for Android and Windows.</p><a class="button" href="#download">Find your download <span>↓</span></a><div class="trust"><span>●</span> No uploads. No account. Just useful tools.</div></div><div class="hero-art"><div class="halo"></div><div class="folder"><span class="folder-flap"></span><span class="folder-logo">DALI<br><i>/11</i></span></div><div class="float-card photo"><span class="tile-icon green">▧</span><span><b>Photo, made lighter</b><small>See sizes before you choose</small></span></div><div class="float-card pdf"><span class="tile-icon coral">PDF</span><span><b>Ready to share</b><small>Your files stay on your device</small></span></div><span class="spark s1">✳</span><span class="spark s2">✦</span><span class="spark s3">✳</span></div><div class="hero-foot"><span>SMALL TASKS, MADE SIMPLE</span><span>ANDROID + WINDOWS</span></div></section>
-    <section class="features" id="features"><div class="section-head"><div><span class="eyebrow">THE TOOLKIT</span><h2>Handy when you<br>need it.</h2></div><p>Open the app, choose a task, and get a useful result without sending files to a website.</p></div><div class="feature-grid"><article class="feature yellow"><span class="number">01 / PDF</span><div class="illustration"><div class="sheet"><b>PDF</b><i></i><i></i><i></i></div><span class="mini-sheet">▧</span></div><h3>Make a PDF</h3><p>Combine photos, scans, and supported documents into a shareable PDF.</p></article><article class="feature mint"><span class="number">02 / COMPRESS</span><div class="illustration"><div class="video-card">MP4</div><div class="arrow">→</div><div class="video-card small">MP4</div><span class="size">SIZE OPTIONS</span></div><h3>Find a smaller size</h3><p>See the selected file’s size and the compression options available for it.</p></article><article class="feature blue"><span class="number">03 / DETAILS</span><div class="illustration"><div class="photo-frame"><span></span></div><div class="meta-card"><b>i</b><span>Photo details<br><small>Review & remove</small></span></div></div><h3>Check photo details</h3><p>Review available metadata, including camera details and location, then create a clean copy.</p></article></div></section>
-    <section class="privacy" id="privacy"><div class="privacy-symbol">⌑</div><div><span class="eyebrow">YOUR FILES STAY YOURS</span><h2>Private by design.</h2><p>Dali/11 is a native app. The files you open are processed on your device. Nothing is uploaded to a Dali/11 server.</p></div><div class="privacy-note"><b>LOCAL PROCESSING</b><small>Android + Windows</small></div></section>
-    <section class="download" id="download"><div><span class="eyebrow">DOWNLOAD DALI/11</span><h2>Pick your device.<br>Get going.</h2><p>Free to download. The app does the file work; this page is only here to help you get it.</p></div><div class="download-actions"><a class="button" href="https://github.com/sanplawir/dali11-releases/releases/latest/download/Dali11-Android.apk">Android APK <span>↓</span></a><small>Android 7.0 or newer · version 0.1.0</small><a class="button button-dark" href="https://github.com/sanplawir/dali11-releases/releases/latest/download/Dali11-Windows-x64.zip">Windows 10/11 <span>↓</span></a><small>64-bit portable app bundle (ZIP) · version 0.1.0</small><p class="version" id="buildStatus">Self-published builds · not digitally signed. Review release notes before installing.</p></div></section>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="fascia" aria-hidden="true">
+    <span class="fascia-orange"></span>
+    <span class="fascia-emerald"></span>
+    <span class="fascia-crimson"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#main" aria-label="Dali/11 home">
+        <img src="icon.svg" alt="" width="38" height="38">
+        <span class="brand-wordmark">Dali<span class="brand-slash">/</span><span class="brand-eleven">11</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workbench" class="nav-live">Try Tools Live</a>
+        <a href="#aisles">Tool Aisles</a>
+        <a href="#privacy">Privacy Receipt</a>
+        <a href="#download">Android &amp; Windows</a>
+      </nav>
+      <a class="btn btn-magenta btn-sm" href="#download">
+        <span>Download Free</span>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="price-sticker">
+            <span class="dot-emerald" aria-hidden="true"></span>
+            <span>100% OFFLINE &middot; 0% CLOUD &middot; FREE FOREVER</span>
+          </div>
+          <h1>Your 24/7 <span class="hl-emerald">offline</span> file counter. <span class="hl-magenta">Zero uploads.</span></h1>
+          <p class="hero-lead">Convert 18+ formats to PDF, format 2&times;2 &amp; 1&times;1 PH ID photos, compress media to exact KB targets, scan receipts, and pack ZIPs right in your browser, phone, or PC. Built for Filipino students and employees.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-yellow btn-cta" href="#workbench">
+              <span class="btn-stack">
+                <strong>Try Tools Live &darr;</strong>
+                <small>All 6 Aisles &middot; Run in Browser Now</small>
+              </span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-5-5m5 5 5-5"/></svg>
+            </a>
+            <a class="btn btn-emerald btn-cta" href="https://github.com/sanplawir/dali11-releases/releases/latest/download/Dali11-Android.apk">
+              <span class="btn-stack">
+                <strong>Download for Android</strong>
+                <small>Android 7.0+ &middot; v1.1.0 &middot; Direct APK</small>
+              </span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+            </a>
+            <a class="btn btn-magenta btn-cta" href="https://github.com/sanplawir/dali11-releases/releases/latest/download/Dali11-Windows-x64.zip">
+              <span class="btn-stack">
+                <strong>Download for Windows</strong>
+                <small>Windows 10/11 64-bit ZIP &middot; v1.1.0</small>
+              </span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+            </a>
+          </div>
+
+          <ul class="trust-list" aria-label="Privacy guarantees">
+            <li>
+              <svg class="ico-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg>
+              <span>NO CLOUD SERVERS</span>
+            </li>
+            <li>
+              <svg class="ico-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg>
+              <span>NO LOGIN WALLS</span>
+            </li>
+            <li>
+              <svg class="ico-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg>
+              <span>NO WATERMARKS</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="counter-card" id="counter-preview" aria-label="24/7 Counter Tool Preview">
+          <div class="counter-head">
+            <div>
+              <span class="counter-title">COUNTER EXPRESS &middot; ON-DEVICE WORKBENCH</span>
+            </div>
+            <span class="shelf-tag">AIRPLANE MODE READY</span>
+          </div>
+
+          <div class="counter-tabs" role="tablist" aria-label="Tool preview tabs">
+            <button type="button" class="tab-btn is-active" role="tab" id="tab-pdf" aria-selected="true" aria-controls="panel-pdf" data-tab="pdf">Make PDF</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-compress" aria-selected="false" aria-controls="panel-compress" data-tab="compress">Smart Compress</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-phid" aria-selected="false" aria-controls="panel-phid" data-tab="phid">PH ID 2&times;2</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-qrzip" aria-selected="false" aria-controls="panel-qrzip" data-tab="qrzip">QR &amp; ZIP</button>
+          </div>
+
+          <div class="counter-body">
+            <div class="tab-panel is-active" role="tabpanel" id="panel-pdf" aria-labelledby="tab-pdf">
+              <div class="preview-header">
+                <span class="aisle-pill pill-crimson">AISLE 01</span>
+                <strong>18+ Formats to Shareable PDF</strong>
+              </div>
+              <p class="preview-desc">Combine photos, office docs, and plain text into one clean PDF directly on your device.</p>
+              <div class="format-chips" aria-label="Supported formats">
+                <span>JPG</span><span>PNG</span><span>WebP</span><span>GIF</span><span>BMP</span>
+                <span>DOCX</span><span>XLSX</span><span>PPTX</span><span>ODT</span><span>EPUB</span>
+                <span>RTF</span><span>HTML</span><span>MD</span><span>CSV</span><span>JSON</span><span>TXT</span>
+              </div>
+              <div class="preview-foot">
+                <button type="button" class="inline-jump" data-launch-aisle="01">Try Make PDF Live &darr;</button>
+                <span class="badge-local">0 KB UPLOADED</span>
+              </div>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-compress" aria-labelledby="tab-compress" hidden>
+              <div class="preview-header">
+                <span class="aisle-pill pill-orange">AISLE 03</span>
+                <strong>Portal-Ready Smart Compress</strong>
+              </div>
+              <p class="preview-desc">Hit exact KB caps for DepEd, PRC, CSC, school, or HR portals using adaptive Canvas compression.</p>
+              <div class="size-meter">
+                <div class="size-row">
+                  <span>Original photo (JPEG)</span>
+                  <strong class="num">4.8 MB</strong>
+                </div>
+                <div class="size-row is-target">
+                  <span>Portal target (&le; 200 KB)</span>
+                  <strong class="num">186 KB</strong>
+                </div>
+                <div class="size-row">
+                  <span>Batch ZIP export</span>
+                  <strong class="num">100% Local</strong>
+                </div>
+              </div>
+              <div class="preview-foot">
+                <button type="button" class="inline-jump" data-launch-aisle="03">Try Compressor Live &darr;</button>
+                <span class="badge-local">ON-DEVICE</span>
+              </div>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-phid" aria-labelledby="tab-phid" hidden>
+              <div class="preview-header">
+                <span class="aisle-pill pill-magenta">AISLE 04</span>
+                <strong>PH ID 2&times;2 &amp; 1&times;1 Print Sheet</strong>
+              </div>
+              <p class="preview-desc">Auto-tile exact 2&times;2, 1&times;1, or Passport PH ID photos onto a 4R or A4 print sheet with cut guides.</p>
+              <div class="id-sheet-mock" aria-hidden="true">
+                <div class="id-tile">2&times;2</div>
+                <div class="id-tile">2&times;2</div>
+                <div class="id-tile">1&times;1</div>
+                <div class="id-tile">1&times;1</div>
+                <div class="id-tile">1&times;1</div>
+                <div class="id-tile">1&times;1</div>
+              </div>
+              <div class="preview-foot">
+                <button type="button" class="inline-jump" data-launch-aisle="04">Try PH ID Maker Live &darr;</button>
+                <span class="badge-local">NO STUDIO FEE</span>
+              </div>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" id="panel-qrzip" aria-labelledby="tab-qrzip" hidden>
+              <div class="preview-header">
+                <span class="aisle-pill pill-emerald">AISLE 06</span>
+                <strong>Offline QR Studio, ZIP &amp; Desk</strong>
+              </div>
+              <p class="preview-desc">Generate crisp QR codes, pack or inspect ZIP archives, clean text, convert CSV/JSON, and check SHA-256.</p>
+              <div class="qrzip-grid">
+                <div class="mini-box">
+                  <strong>QR Studio</strong>
+                  <span>URL &middot; Wi-Fi &middot; vCard &middot; Email PNG</span>
+                </div>
+                <div class="mini-box">
+                  <strong>ZIP &amp; Study Tools</strong>
+                  <span>Pack/Unpack &middot; Text &middot; CSV &middot; SHA-256</span>
+                </div>
+              </div>
+              <div class="preview-foot">
+                <button type="button" class="inline-jump" data-launch-aisle="06">Try Desk Counter Live &darr;</button>
+                <span class="badge-local">100% LOCAL</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- INTERACTIVE 24/7 LIVE WEB WORKBENCH                                 -->
+    <!-- =================================================================== -->
+    <section class="workbench-section" id="workbench" aria-labelledby="workbench-heading">
+      <div class="container">
+        <div class="section-top wb-section-top">
+          <div>
+            <div class="price-sticker wb-sticker">
+              <span class="dot-emerald" aria-hidden="true"></span>
+              <span>LIVE IN YOUR BROWSER &middot; 100% CLIENT-SIDE &middot; 0 KB SENT TO SERVERS</span>
+            </div>
+            <h2 id="workbench-heading">Interactive 24/7 Web Workbench</h2>
+            <p>Drop or pick real files below to test all 6 Dali/11 aisles instantly. Everything runs locally in your browser memory using self-hosted engines.</p>
+          </div>
+          <div class="wb-status-pill" aria-live="polite" id="wb-global-status">
+            <span class="dot-emerald" aria-hidden="true"></span>
+            <span>LOCAL ENGINE READY</span>
+          </div>
+        </div>
+
+        <div class="workbench-shell">
+          <div class="wb-aisle-tabs" role="tablist" aria-label="Workbench Convenience Aisles">
+            <button type="button" class="wb-tab is-active" role="tab" id="wb-tab-01" aria-selected="true" aria-controls="wb-panel-01" data-wb-aisle="01">
+              <span class="wb-tab-num pill-crimson">01</span>
+              <span class="wb-tab-label">Make PDF</span>
+            </button>
+            <button type="button" class="wb-tab" role="tab" id="wb-tab-02" aria-selected="false" aria-controls="wb-panel-02" data-wb-aisle="02">
+              <span class="wb-tab-num pill-orange">02</span>
+              <span class="wb-tab-label">PDF Toolkit</span>
+            </button>
+            <button type="button" class="wb-tab" role="tab" id="wb-tab-03" aria-selected="false" aria-controls="wb-panel-03" data-wb-aisle="03">
+              <span class="wb-tab-num pill-emerald">03</span>
+              <span class="wb-tab-label">Smart Compress</span>
+            </button>
+            <button type="button" class="wb-tab" role="tab" id="wb-tab-04" aria-selected="false" aria-controls="wb-panel-04" data-wb-aisle="04">
+              <span class="wb-tab-num pill-magenta">04</span>
+              <span class="wb-tab-label">PH ID &amp; Scan</span>
+            </button>
+            <button type="button" class="wb-tab" role="tab" id="wb-tab-05" aria-selected="false" aria-controls="wb-panel-05" data-wb-aisle="05">
+              <span class="wb-tab-num pill-crimson">05</span>
+              <span class="wb-tab-label">EXIF &amp; Convert</span>
+            </button>
+            <button type="button" class="wb-tab" role="tab" id="wb-tab-06" aria-selected="false" aria-controls="wb-panel-06" data-wb-aisle="06">
+              <span class="wb-tab-num pill-orange">06</span>
+              <span class="wb-tab-label">Desk &amp; Study</span>
+            </button>
+          </div>
+
+          <div class="wb-panels">
+            <!-- ==================== AISLE 01: MAKE PDF ==================== -->
+            <div class="wb-panel is-active" role="tabpanel" id="wb-panel-01" aria-labelledby="wb-tab-01">
+              <div class="wb-panel-head">
+                <div>
+                  <span class="aisle-pill pill-crimson">AISLE 01 &middot; LIVE</span>
+                  <h3>Make PDF from Photos &amp; Documents</h3>
+                  <p>Append JPG, PNG, WebP, GIF, BMP, DOCX, XLSX, PPTX, ODT, ODS, ODP, EPUB, RTF, HTML, MD, CSV, TSV, JSON, XML, TXT, or code files into one crisp PDF.</p>
+                </div>
+                <span class="shelf-tag">APPENDS FILES</span>
+              </div>
+
+              <div class="wb-two-col">
+                <div class="wb-col-main">
+                  <label class="dropzone" id="a1-dropzone" for="a1-file-input">
+                    <input type="file" id="a1-file-input" class="sr-input" multiple accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp,.docx,.xlsx,.pptx,.odt,.ods,.odp,.epub,.rtf,.html,.htm,.md,.markdown,.csv,.tsv,.json,.xml,.txt,.js,.ts,.py,.java,.kt,.c,.cpp,.css,.sql,.log,.yaml,.yml,.ini">
+                    <span class="dropzone-icon" aria-hidden="true">+</span>
+                    <strong>Drop images or documents here, or click to pick files</strong>
+                    <span class="dropzone-sub">Adding more files appends to your queue &middot; Reorder anytime</span>
+                  </label>
+
+                  <div class="wb-queue-head">
+                    <strong id="a1-queue-count">Queue (0 files)</strong>
+                    <button type="button" class="btn-mini btn-outline" id="a1-clear-btn" disabled>Clear Queue</button>
+                  </div>
+                  <ul class="file-queue" id="a1-queue-list" aria-live="polite">
+                    <li class="queue-empty">No files queued yet. Drop photos or Office/text files above.</li>
+                  </ul>
+                </div>
+
+                <div class="wb-col-side">
+                  <div class="control-box">
+                    <h4>PDF Page Settings</h4>
+                    <div class="field-group">
+                      <label for="a1-paper-size">Paper Size</label>
+                      <select id="a1-paper-size" class="wb-select">
+                        <option value="a4" selected>A4 (210 &times; 297 mm)</option>
+                        <option value="letter">Letter (8.5 &times; 11 in)</option>
+                        <option value="legal">Legal (8.5 &times; 14 in)</option>
+                        <option value="longbond">PH Long Bond / Folio (8.5 &times; 13 in)</option>
+                      </select>
+                    </div>
+                    <div class="field-group">
+                      <label for="a1-orientation">Orientation</label>
+                      <select id="a1-orientation" class="wb-select">
+                        <option value="portrait" selected>Portrait</option>
+                        <option value="landscape">Landscape</option>
+                      </select>
+                    </div>
+                    <div class="field-group">
+                      <label for="a1-filename">Output File Name</label>
+                      <input type="text" id="a1-filename" class="wb-input" value="dali11-document.pdf" autocomplete="off">
+                    </div>
+                    <label class="wb-check">
+                      <input type="checkbox" id="a1-page-numbers" checked>
+                      <span>Add page numbers at bottom footer</span>
+                    </label>
+                    <button type="button" class="btn btn-emerald btn-block" id="a1-build-btn" disabled>
+                      <span>Build &amp; Download PDF</span>
+                      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+                    </button>
+                    <p class="wb-msg" id="a1-status" aria-live="polite"></p>
+                  </div>
+                  <div id="a1-receipt" class="wb-receipt-slot"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== AISLE 02: PDF TOOLKIT ==================== -->
+            <div class="wb-panel" role="tabpanel" id="wb-panel-02" aria-labelledby="wb-tab-02" hidden>
+              <div class="wb-panel-head">
+                <div>
+                  <span class="aisle-pill pill-orange">AISLE 02 &middot; LIVE</span>
+                  <h3>PDF Toolkit: Merge, Split, Rotate &amp; Stamp</h3>
+                  <p>Modify real PDF files directly in your browser using self-hosted pdf-lib. Zero uploads, instant download.</p>
+                </div>
+                <span class="shelf-tag">PDF-LIB LOCAL</span>
+              </div>
+
+              <div class="subtabs" role="tablist" aria-label="PDF Toolkit modes" data-subtab-group="a2">
+                <button type="button" class="subtab-btn is-active" data-subtab="a2-merge">Merge PDFs</button>
+                <button type="button" class="subtab-btn" data-subtab="a2-split">Split / Extract</button>
+                <button type="button" class="subtab-btn" data-subtab="a2-rotate">Rotate Pages</button>
+                <button type="button" class="subtab-btn" data-subtab="a2-watermark">Watermark &amp; Numbers</button>
+              </div>
+
+              <!-- A2 Merge -->
+              <div class="subtab-panel is-active" id="a2-merge">
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <label class="dropzone" id="a2-merge-drop" for="a2-merge-input">
+                      <input type="file" id="a2-merge-input" class="sr-input" multiple accept="application/pdf,.pdf">
+                      <span class="dropzone-icon" aria-hidden="true">+</span>
+                      <strong>Drop 2 or more PDF files to merge, or click to browse</strong>
+                      <span class="dropzone-sub">Appends PDFs &middot; Drag or click Up/Down to set page order</span>
+                    </label>
+                    <div class="wb-queue-head">
+                      <strong id="a2-merge-count">PDF Queue (0 files)</strong>
+                      <button type="button" class="btn-mini btn-outline" id="a2-merge-clear" disabled>Clear</button>
+                    </div>
+                    <ul class="file-queue" id="a2-merge-list">
+                      <li class="queue-empty">No PDFs added yet.</li>
+                    </ul>
+                  </div>
+                  <div class="wb-col-side">
+                    <div class="control-box">
+                      <h4>Merge Output</h4>
+                      <div class="field-group">
+                        <label for="a2-merge-name">Output File Name</label>
+                        <input type="text" id="a2-merge-name" class="wb-input" value="dali11-merged.pdf" autocomplete="off">
+                      </div>
+                      <button type="button" class="btn btn-emerald btn-block" id="a2-merge-btn" disabled>
+                        <span>Merge PDFs &amp; Download</span>
+                        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+                      </button>
+                      <p class="wb-msg" id="a2-merge-status" aria-live="polite"></p>
+                    </div>
+                    <div id="a2-merge-receipt" class="wb-receipt-slot"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- A2 Split -->
+              <div class="subtab-panel" id="a2-split" hidden>
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <label class="dropzone" id="a2-split-drop" for="a2-split-input">
+                      <input type="file" id="a2-split-input" class="sr-input" accept="application/pdf,.pdf">
+                      <span class="dropzone-icon" aria-hidden="true">&#9986;</span>
+                      <strong>Drop a PDF to split / extract pages</strong>
+                      <span class="dropzone-sub" id="a2-split-fileinfo">No PDF loaded</span>
+                    </label>
+                  </div>
+                  <div class="wb-col-side">
+                    <div class="control-box">
+                      <h4>Extract Page Ranges</h4>
+                      <div class="field-group">
+                        <label for="a2-split-ranges">Pages to extract (e.g. 1-3, 5, 8-10)</label>
+                        <input type="text" id="a2-split-ranges" class="wb-input" placeholder="1-3, 5" autocomplete="off">
+                      </div>
+                      <button type="button" class="btn btn-emerald btn-block" id="a2-split-btn" disabled>
+                        <span>Extract &amp; Download PDF</span>
+                        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+                      </button>
+                      <p class="wb-msg" id="a2-split-status" aria-live="polite"></p>
+                    </div>
+                    <div id="a2-split-receipt" class="wb-receipt-slot"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- A2 Rotate -->
+              <div class="subtab-panel" id="a2-rotate" hidden>
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <label class="dropzone" id="a2-rot-drop" for="a2-rot-input">
+                      <input type="file" id="a2-rot-input" class="sr-input" accept="application/pdf,.pdf">
+                      <span class="dropzone-icon" aria-hidden="true">&#8635;</span>
+                      <strong>Drop a PDF to rotate pages</strong>
+                      <span class="dropzone-sub" id="a2-rot-fileinfo">No PDF loaded</span>
+                    </label>
+                  </div>
+                  <div class="wb-col-side">
+                    <div class="control-box">
+                      <h4>Rotation Options</h4>
+                      <div class="field-group">
+                        <label for="a2-rot-angle">Rotate Clockwise By</label>
+                        <select id="a2-rot-angle" class="wb-select">
+                          <option value="90" selected>90&deg; Clockwise</option>
+                          <option value="180">180&deg; (Flip Upside Down)</option>
+                          <option value="270">270&deg; (90&deg; Counter-Clockwise)</option>
+                        </select>
+                      </div>
+                      <div class="field-group">
+                        <label for="a2-rot-pages">Target Pages (blank = all pages)</label>
+                        <input type="text" id="a2-rot-pages" class="wb-input" placeholder="All pages, or e.g. 2, 4-6" autocomplete="off">
+                      </div>
+                      <button type="button" class="btn btn-emerald btn-block" id="a2-rot-btn" disabled>
+                        <span>Rotate &amp; Download PDF</span>
+                        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+                      </button>
+                      <p class="wb-msg" id="a2-rot-status" aria-live="polite"></p>
+                    </div>
+                    <div id="a2-rot-receipt" class="wb-receipt-slot"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- A2 Watermark & Page Numbers -->
+              <div class="subtab-panel" id="a2-watermark" hidden>
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <label class="dropzone" id="a2-wm-drop" for="a2-wm-input">
+                      <input type="file" id="a2-wm-input" class="sr-input" accept="application/pdf,.pdf">
+                      <span class="dropzone-icon" aria-hidden="true">&#9733;</span>
+                      <strong>Drop a PDF to add diagonal watermark or page numbers</strong>
+                      <span class="dropzone-sub" id="a2-wm-fileinfo">No PDF loaded</span>
+                    </label>
+                  </div>
+                  <div class="wb-col-side">
+                    <div class="control-box">
+                      <h4>Stamp &amp; Footer</h4>
+                      <div class="field-group">
+                        <label for="a2-wm-text">Diagonal Watermark Text (optional)</label>
+                        <input type="text" id="a2-wm-text" class="wb-input" value="CONFIDENTIAL" placeholder="e.g. DRAFT, COPY ONLY" autocomplete="off">
+                      </div>
+                      <div class="field-group">
+                        <label for="a2-wm-opacity">Watermark Opacity: <span id="a2-wm-opacity-val" class="num">25%</span></label>
+                        <input type="range" id="a2-wm-opacity" class="wb-range" min="10" max="60" value="25">
+                      </div>
+                      <label class="wb-check">
+                        <input type="checkbox" id="a2-wm-numbers" checked>
+                        <span>Stamp page numbers (Page X of Y) at footer</span>
+                      </label>
+                      <button type="button" class="btn btn-emerald btn-block" id="a2-wm-btn" disabled>
+                        <span>Apply &amp; Download PDF</span>
+                        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+                      </button>
+                      <p class="wb-msg" id="a2-wm-status" aria-live="polite"></p>
+                    </div>
+                    <div id="a2-wm-receipt" class="wb-receipt-slot"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== AISLE 03: SMART PHOTO COMPRESSOR ==================== -->
+            <div class="wb-panel" role="tabpanel" id="wb-panel-03" aria-labelledby="wb-tab-03" hidden>
+              <div class="wb-panel-head">
+                <div>
+                  <span class="aisle-pill pill-emerald">AISLE 03 &middot; LIVE</span>
+                  <h3>Smart Photo Compressor (Exact KB Target)</h3>
+                  <p>Uses adaptive Canvas downscaling and JPEG quality binary search to genuinely hit strict portal, chat, or email size caps.</p>
+                </div>
+                <span class="shelf-tag">BATCH + ZIP</span>
+              </div>
+
+              <div class="wb-two-col">
+                <div class="wb-col-main">
+                  <label class="dropzone" id="a3-dropzone" for="a3-file-input">
+                    <input type="file" id="a3-file-input" class="sr-input" multiple accept="image/*">
+                    <span class="dropzone-icon" aria-hidden="true">+</span>
+                    <strong>Drop 1 or multiple photos to compress</strong>
+                    <span class="dropzone-sub">JPG, PNG, WebP, BMP &middot; Multiple files can be downloaded as a single .ZIP</span>
+                  </label>
+
+                  <div class="wb-queue-head">
+                    <strong id="a3-count">Selected Photos (0)</strong>
+                    <button type="button" class="btn-mini btn-outline" id="a3-clear-btn" disabled>Clear</button>
+                  </div>
+
+                  <div class="result-cards" id="a3-results" aria-live="polite">
+                    <div class="queue-empty">Pick one or more photos and click Compress to see live before/after savings.</div>
+                  </div>
+                </div>
+
+                <div class="wb-col-side">
+                  <div class="control-box">
+                    <h4>Target Size Preset</h4>
+                    <div class="preset-grid" id="a3-presets" role="group" aria-label="Compression size presets">
+                      <button type="button" class="preset-btn is-active" data-kb="200">Portal &le;200KB</button>
+                      <button type="button" class="preset-btn" data-kb="500">Chat &le;500KB</button>
+                      <button type="button" class="preset-btn" data-kb="1024">Email &le;1MB</button>
+                      <button type="button" class="preset-btn" data-kb="2048">Balanced &le;2MB</button>
+                    </div>
+                    <div class="field-group">
+                      <label for="a3-custom-kb">Custom Target (KB)</label>
+                      <input type="number" id="a3-custom-kb" class="wb-input num" min="20" max="10240" value="200">
+                    </div>
+                    <button type="button" class="btn btn-emerald btn-block" id="a3-run-btn" disabled>
+                      <span>Compress Photos Now</span>
+                      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                    </button>
+                    <button type="button" class="btn btn-magenta btn-block" id="a3-zip-btn" hidden>
+                      <span>Download All as .ZIP</span>
+                      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+                    </button>
+                    <p class="wb-msg" id="a3-status" aria-live="polite"></p>
+                  </div>
+                  <div id="a3-receipt" class="wb-receipt-slot"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== AISLE 04: PH ID PHOTO & DOC SCAN ==================== -->
+            <div class="wb-panel" role="tabpanel" id="wb-panel-04" aria-labelledby="wb-tab-04" hidden>
+              <div class="wb-panel-head">
+                <div>
+                  <span class="aisle-pill pill-magenta">AISLE 04 &middot; LIVE</span>
+                  <h3>PH ID Photo Maker &amp; Doc / Receipt Scan Enhancer</h3>
+                  <p>Format exact 1&times;1, 2&times;2, or PH Passport IDs with 4R/A4 print sheets, or clean up photographed receipts and forms.</p>
+                </div>
+                <span class="shelf-tag">300 DPI PRINT</span>
+              </div>
+
+              <div class="subtabs" role="tablist" aria-label="PH ID and Scanner modes" data-subtab-group="a4">
+                <button type="button" class="subtab-btn is-active" data-subtab="a4-id">PH ID Photo Maker</button>
+                <button type="button" class="subtab-btn" data-subtab="a4-scan">Doc / Receipt Scan Enhancer</button>
+              </div>
+
+              <!-- A4 PH ID -->
+              <div class="subtab-panel is-active" id="a4-id">
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <label class="dropzone dropzone-compact" id="a4-id-drop" for="a4-id-input">
+                      <input type="file" id="a4-id-input" class="sr-input" accept="image/*">
+                      <span class="dropzone-icon" aria-hidden="true">&#128100;</span>
+                      <strong>Drop or pick a portrait photo</strong>
+                      <span class="dropzone-sub">Auto-centers face crop &middot; Adjust zoom &amp; vertical framing below</span>
+                    </label>
+                    <div class="canvas-stage">
+                      <div class="canvas-frame">
+                        <span class="canvas-badge" id="a4-id-badge">LIVE ID PREVIEW (2&times;2 in &middot; 600&times;600 px)</span>
+                        <canvas id="a4-id-canvas" width="600" height="600"></canvas>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="wb-col-side">
+                    <div class="control-box">
+                      <h4>PH ID Layout</h4>
+                      <div class="preset-grid preset-grid-3" id="a4-id-sizes">
+                        <button type="button" class="preset-btn" data-idsize="1x1">1&times;1 in<br><small>300&times;300</small></button>
+                        <button type="button" class="preset-btn is-active" data-idsize="2x2">2&times;2 in<br><small>600&times;600</small></button>
+                        <button type="button" class="preset-btn" data-idsize="passport">Passport PH<br><small>35&times;45mm</small></button>
+                      </div>
+                      <div class="field-group">
+                        <label for="a4-id-zoom">Zoom: <span id="a4-id-zoom-val" class="num">100%</span></label>
+                        <input type="range" id="a4-id-zoom" class="wb-range" min="100" max="220" value="100">
+                      </div>
+                      <div class="field-group">
+                        <label for="a4-id-offsety">Vertical Framing: <span id="a4-id-offsety-val" class="num">0%</span></label>
+                        <input type="range" id="a4-id-offsety" class="wb-range" min="-35" max="35" value="0">
+                      </div>
+                      <div class="action-stack">
+                        <button type="button" class="btn btn-emerald btn-block" id="a4-dl-digital" disabled>
+                          <span>Download Digital ID (&le;200KB JPG)</span>
+                        </button>
+                        <button type="button" class="btn btn-magenta btn-block" id="a4-dl-4r-png" disabled>
+                          <span>Download 4R Print Sheet (PNG)</span>
+                        </button>
+                        <div class="btn-pair">
+                          <button type="button" class="btn btn-yellow btn-sm-full" id="a4-dl-4r-pdf" disabled>4R Sheet (PDF)</button>
+                          <button type="button" class="btn btn-outline-dark btn-sm-full" id="a4-dl-a4-pdf" disabled>A4 Sheet (PDF)</button>
+                        </div>
+                      </div>
+                      <p class="wb-msg" id="a4-id-status" aria-live="polite"></p>
+                    </div>
+                    <div id="a4-id-receipt" class="wb-receipt-slot"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- A4 Doc Scan -->
+              <div class="subtab-panel" id="a4-scan" hidden>
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <label class="dropzone dropzone-compact" id="a4-scan-drop" for="a4-scan-input">
+                      <input type="file" id="a4-scan-input" class="sr-input" accept="image/*">
+                      <span class="dropzone-icon" aria-hidden="true">&#128196;</span>
+                      <strong>Drop or pick a receipt, form, or whiteboard photo</strong>
+                      <span class="dropzone-sub">Applies real pixel-level enhancement locally on Canvas</span>
+                    </label>
+                    <div class="canvas-stage">
+                      <div class="canvas-frame canvas-frame-wide">
+                        <span class="canvas-badge" id="a4-scan-badge">LIVE SCAN PREVIEW</span>
+                        <canvas id="a4-scan-canvas" width="640" height="420"></canvas>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="wb-col-side">
+                    <div class="control-box">
+                      <h4>Scan Filter &amp; Rotation</h4>
+                      <div class="preset-grid" id="a4-scan-filters">
+                        <button type="button" class="preset-btn is-active" data-filter="auto">Auto Contrast</button>
+                        <button type="button" class="preset-btn" data-filter="bw">Crisp B&amp;W Scan</button>
+                        <button type="button" class="preset-btn" data-filter="whiteboard">Whiteboard Boost</button>
+                        <button type="button" class="preset-btn" data-filter="gray">Grayscale</button>
+                        <button type="button" class="preset-btn" data-filter="original">Original</button>
+                        <button type="button" class="preset-btn btn-rotate-accent" id="a4-scan-rotate">Rotate 90&deg;</button>
+                      </div>
+                      <div class="action-stack">
+                        <button type="button" class="btn btn-emerald btn-block" id="a4-scan-dl-jpg" disabled>
+                          <span>Download Clean JPG</span>
+                        </button>
+                        <button type="button" class="btn btn-magenta btn-block" id="a4-scan-dl-pdf" disabled>
+                          <span>Download A4 PDF</span>
+                        </button>
+                      </div>
+                      <p class="wb-msg" id="a4-scan-status" aria-live="polite"></p>
+                    </div>
+                    <div id="a4-scan-receipt" class="wb-receipt-slot"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== AISLE 05: PHOTO DETAILS & CONVERTER ==================== -->
+            <div class="wb-panel" role="tabpanel" id="wb-panel-05" aria-labelledby="wb-tab-05" hidden>
+              <div class="wb-panel-head">
+                <div>
+                  <span class="aisle-pill pill-crimson">AISLE 05 &middot; LIVE</span>
+                  <h3>EXIF Privacy Inspector &amp; Image Converter / Resizer</h3>
+                  <p>Read real JPEG EXIF camera &amp; GPS headers, strip private metadata before sharing, or batch convert and resize photos.</p>
+                </div>
+                <span class="shelf-tag">EXIF CLEAN</span>
+              </div>
+
+              <div class="subtabs" role="tablist" aria-label="Photo Details and Converter modes" data-subtab-group="a5">
+                <button type="button" class="subtab-btn is-active" data-subtab="a5-exif">EXIF Inspector &amp; Stripper</button>
+                <button type="button" class="subtab-btn" data-subtab="a5-convert">Image Converter &amp; Resizer</button>
+              </div>
+
+              <!-- A5 EXIF -->
+              <div class="subtab-panel is-active" id="a5-exif">
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <label class="dropzone" id="a5-exif-drop" for="a5-exif-input">
+                      <input type="file" id="a5-exif-input" class="sr-input" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+                      <span class="dropzone-icon" aria-hidden="true">&#128269;</span>
+                      <strong>Drop a photo to inspect hidden EXIF &amp; GPS metadata</strong>
+                      <span class="dropzone-sub">Reads binary JPEG APP1 TIFF/EXIF/GPS tags locally</span>
+                    </label>
+                    <div id="a5-exif-alert" class="privacy-alert" hidden></div>
+                    <div class="exif-table-wrap" id="a5-exif-table">
+                      <div class="queue-empty">No photo inspected yet. Drop a JPEG from your phone camera to check for GPS tags.</div>
+                    </div>
+                  </div>
+                  <div class="wb-col-side">
+                    <div class="control-box">
+                      <h4>Privacy Scrubber</h4>
+                      <p class="control-hint">Re-encodes the image pixels cleanly onto a fresh HTML5 Canvas, removing 100% of EXIF camera info, timestamps, and GPS coordinates.</p>
+                      <button type="button" class="btn btn-emerald btn-block" id="a5-strip-btn" disabled>
+                        <span>Strip Metadata &amp; Download Clean Copy</span>
+                        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+                      </button>
+                      <p class="wb-msg" id="a5-exif-status" aria-live="polite"></p>
+                    </div>
+                    <div id="a5-exif-receipt" class="wb-receipt-slot"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- A5 Image Converter -->
+              <div class="subtab-panel" id="a5-convert" hidden>
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <label class="dropzone" id="a5-conv-drop" for="a5-conv-input">
+                      <input type="file" id="a5-conv-input" class="sr-input" multiple accept="image/*">
+                      <span class="dropzone-icon" aria-hidden="true">+</span>
+                      <strong>Drop 1 or multiple images to convert / resize</strong>
+                      <span class="dropzone-sub">Supports JPG, PNG, WebP, GIF, BMP &middot; Single or .ZIP batch export</span>
+                    </label>
+                    <div class="wb-queue-head">
+                      <strong id="a5-conv-count">Selected Images (0)</strong>
+                      <button type="button" class="btn-mini btn-outline" id="a5-conv-clear" disabled>Clear</button>
+                    </div>
+                    <div class="result-cards" id="a5-conv-results">
+                      <div class="queue-empty">Pick images, choose output format &amp; optional max width, then click Convert.</div>
+                    </div>
+                  </div>
+                  <div class="wb-col-side">
+                    <div class="control-box">
+                      <h4>Conversion Settings</h4>
+                      <div class="field-group">
+                        <label for="a5-conv-format">Output Format</label>
+                        <select id="a5-conv-format" class="wb-select">
+                          <option value="image/jpeg" selected>JPEG (.jpg)</option>
+                          <option value="image/png">PNG (.png &middot; Lossless)</option>
+                          <option value="image/webp">WebP (.webp &middot; Modern)</option>
+                        </select>
+                      </div>
+                      <div class="field-group">
+                        <label for="a5-conv-quality">Quality: <span id="a5-conv-quality-val" class="num">88%</span></label>
+                        <input type="range" id="a5-conv-quality" class="wb-range" min="40" max="100" value="88">
+                      </div>
+                      <div class="field-group">
+                        <label for="a5-conv-maxw">Optional Max Width (px)</label>
+                        <input type="number" id="a5-conv-maxw" class="wb-input num" min="64" max="8000" placeholder="Leave blank to keep original">
+                      </div>
+                      <button type="button" class="btn btn-emerald btn-block" id="a5-conv-run" disabled>
+                        <span>Convert Images</span>
+                      </button>
+                      <button type="button" class="btn btn-magenta btn-block" id="a5-conv-zip" hidden>
+                        <span>Download All as .ZIP</span>
+                      </button>
+                      <p class="wb-msg" id="a5-conv-status" aria-live="polite"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== AISLE 06: DESK & STUDY COUNTER ==================== -->
+            <div class="wb-panel" role="tabpanel" id="wb-panel-06" aria-labelledby="wb-tab-06" hidden>
+              <div class="wb-panel-head">
+                <div>
+                  <span class="aisle-pill pill-orange">AISLE 06 &middot; LIVE</span>
+                  <h3>Desk &amp; Study Counter: QR Studio, ZIP, Text, CSV/JSON &amp; SHA-256</h3>
+                  <p>Everyday offline utilities for students, offices, and developers — all running instantly with zero external APIs.</p>
+                </div>
+                <span class="shelf-tag">4-IN-1 DESK</span>
+              </div>
+
+              <div class="subtabs" role="tablist" aria-label="Desk and Study tools" data-subtab-group="a6">
+                <button type="button" class="subtab-btn is-active" data-subtab="a6-qr">Offline QR Studio</button>
+                <button type="button" class="subtab-btn" data-subtab="a6-zip">ZIP Counter</button>
+                <button type="button" class="subtab-btn" data-subtab="a6-text">Essay / Text Counter</button>
+                <button type="button" class="subtab-btn" data-subtab="a6-data">CSV &harr; JSON + SHA-256</button>
+              </div>
+
+              <!-- A6 QR Studio -->
+              <div class="subtab-panel is-active" id="a6-qr">
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <div class="control-box">
+                      <div class="field-group">
+                        <label for="a6-qr-type">QR Payload Type</label>
+                        <select id="a6-qr-type" class="wb-select">
+                          <option value="text" selected>URL / Plain Text</option>
+                          <option value="wifi">Wi-Fi Network</option>
+                          <option value="vcard">vCard Contact</option>
+                          <option value="email">Email (mailto)</option>
+                        </select>
+                      </div>
+
+                      <div id="a6-qr-fields-text">
+                        <div class="field-group">
+                          <label for="a6-qr-text">URL or Text</label>
+                          <textarea id="a6-qr-text" class="wb-textarea" rows="3" placeholder="https://dali11.vercel.app or any text">https://dali11.vercel.app</textarea>
+                        </div>
+                      </div>
+
+                      <div id="a6-qr-fields-wifi" hidden>
+                        <div class="field-row">
+                          <div class="field-group">
+                            <label for="a6-qr-ssid">Wi-Fi Name (SSID)</label>
+                            <input type="text" id="a6-qr-ssid" class="wb-input" placeholder="DaliStore_5G">
+                          </div>
+                          <div class="field-group">
+                            <label for="a6-qr-sec">Security</label>
+                            <select id="a6-qr-sec" class="wb-select">
+                              <option value="WPA" selected>WPA / WPA2</option>
+                              <option value="WEP">WEP</option>
+                              <option value="nopass">Open (No Password)</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="field-group">
+                          <label for="a6-qr-pass">Password</label>
+                          <input type="text" id="a6-qr-pass" class="wb-input" placeholder="Enter Wi-Fi password">
+                        </div>
+                      </div>
+
+                      <div id="a6-qr-fields-vcard" hidden>
+                        <div class="field-row">
+                          <div class="field-group">
+                            <label for="a6-qr-vname">Full Name</label>
+                            <input type="text" id="a6-qr-vname" class="wb-input" placeholder="Juan Dela Cruz">
+                          </div>
+                          <div class="field-group">
+                            <label for="a6-qr-vorg">Organization / School</label>
+                            <input type="text" id="a6-qr-vorg" class="wb-input" placeholder="Dali/11 PH">
+                          </div>
+                        </div>
+                        <div class="field-row">
+                          <div class="field-group">
+                            <label for="a6-qr-vphone">Phone</label>
+                            <input type="text" id="a6-qr-vphone" class="wb-input" placeholder="+63 917 000 0000">
+                          </div>
+                          <div class="field-group">
+                            <label for="a6-qr-vemail">Email</label>
+                            <input type="email" id="a6-qr-vemail" class="wb-input" placeholder="juan@example.com">
+                          </div>
+                        </div>
+                      </div>
+
+                      <div id="a6-qr-fields-email" hidden>
+                        <div class="field-group">
+                          <label for="a6-qr-eto">Recipient Email</label>
+                          <input type="email" id="a6-qr-eto" class="wb-input" placeholder="hello@example.com">
+                        </div>
+                        <div class="field-group">
+                          <label for="a6-qr-esubj">Subject</label>
+                          <input type="text" id="a6-qr-esubj" class="wb-input" placeholder="Thesis Submission">
+                        </div>
+                        <div class="field-group">
+                          <label for="a6-qr-ebody">Message Body</label>
+                          <textarea id="a6-qr-ebody" class="wb-textarea" rows="2" placeholder="Optional message"></textarea>
+                        </div>
+                      </div>
+
+                      <div class="field-row">
+                        <div class="field-group">
+                          <label for="a6-qr-ec">Error Correction</label>
+                          <select id="a6-qr-ec" class="wb-select">
+                            <option value="L">L (7%)</option>
+                            <option value="M" selected>M (15% &middot; Balanced)</option>
+                            <option value="Q">Q (25%)</option>
+                            <option value="H">H (30% &middot; Best for Print)</option>
+                          </select>
+                        </div>
+                        <div class="field-group">
+                          <label for="a6-qr-color">QR Ink Color</label>
+                          <select id="a6-qr-color" class="wb-select">
+                            <option value="#141917" selected>Classic Ink (#141917)</option>
+                            <option value="#007A4D">Dali Emerald (#007A4D)</option>
+                            <option value="#8E1B6A">Dali Magenta (#8E1B6A)</option>
+                          </select>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="wb-col-side">
+                    <div class="qr-preview-box">
+                      <canvas id="a6-qr-canvas" width="512" height="512"></canvas>
+                      <div class="action-stack">
+                        <button type="button" class="btn btn-emerald btn-block" id="a6-qr-dl">
+                          <span>Download Crisp QR (PNG)</span>
+                          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+                        </button>
+                      </div>
+                      <p class="wb-msg" id="a6-qr-status" aria-live="polite"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- A6 ZIP Counter -->
+              <div class="subtab-panel" id="a6-zip" hidden>
+                <div class="wb-two-col wb-equal-col">
+                  <div class="control-box">
+                    <h4>Pack Files &rarr; .ZIP</h4>
+                    <label class="dropzone dropzone-compact" id="a6-zip-pack-drop" for="a6-zip-pack-input">
+                      <input type="file" id="a6-zip-pack-input" class="sr-input" multiple>
+                      <span class="dropzone-icon" aria-hidden="true">+</span>
+                      <strong>Drop files to bundle into a .ZIP</strong>
+                      <span class="dropzone-sub">Appends files &middot; Compressed locally via JSZip</span>
+                    </label>
+                    <div class="wb-queue-head">
+                      <strong id="a6-zip-pack-count">Files to Pack (0)</strong>
+                      <button type="button" class="btn-mini btn-outline" id="a6-zip-pack-clear" disabled>Clear</button>
+                    </div>
+                    <ul class="file-queue" id="a6-zip-pack-list">
+                      <li class="queue-empty">No files added yet.</li>
+                    </ul>
+                    <div class="field-group">
+                      <label for="a6-zip-name">Archive Name</label>
+                      <input type="text" id="a6-zip-name" class="wb-input" value="dali11-bundle.zip" autocomplete="off">
+                    </div>
+                    <button type="button" class="btn btn-emerald btn-block" id="a6-zip-pack-btn" disabled>
+                      <span>Create &amp; Download .ZIP</span>
+                    </button>
+                    <p class="wb-msg" id="a6-zip-pack-status" aria-live="polite"></p>
+                  </div>
+
+                  <div class="control-box">
+                    <h4>Inspect &amp; Extract .ZIP</h4>
+                    <label class="dropzone dropzone-compact" id="a6-zip-unpack-drop" for="a6-zip-unpack-input">
+                      <input type="file" id="a6-zip-unpack-input" class="sr-input" accept=".zip,application/zip">
+                      <span class="dropzone-icon" aria-hidden="true">&#128230;</span>
+                      <strong>Drop a .ZIP archive to inspect &amp; extract</strong>
+                      <span class="dropzone-sub">Download individual files without uploading</span>
+                    </label>
+                    <div class="wb-queue-head">
+                      <strong id="a6-zip-unpack-count">Archive Contents</strong>
+                    </div>
+                    <ul class="file-queue" id="a6-zip-unpack-list">
+                      <li class="queue-empty">Drop any .zip file above to list and extract entries.</li>
+                    </ul>
+                    <p class="wb-msg" id="a6-zip-unpack-status" aria-live="polite"></p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- A6 Essay / Text Counter -->
+              <div class="subtab-panel" id="a6-text" hidden>
+                <div class="stat-strip" aria-live="polite">
+                  <div class="stat-tile"><strong class="num" id="a6-stat-words">0</strong><span>Words</span></div>
+                  <div class="stat-tile"><strong class="num" id="a6-stat-chars">0</strong><span>Chars</span></div>
+                  <div class="stat-tile"><strong class="num" id="a6-stat-nospace">0</strong><span>No Spaces</span></div>
+                  <div class="stat-tile"><strong class="num" id="a6-stat-sentences">0</strong><span>Sentences</span></div>
+                  <div class="stat-tile"><strong class="num" id="a6-stat-paras">0</strong><span>Paragraphs</span></div>
+                  <div class="stat-tile"><strong class="num" id="a6-stat-read">0 min</strong><span>Read Time</span></div>
+                </div>
+                <textarea id="a6-text-area" class="wb-textarea wb-textarea-lg" rows="7" placeholder="Paste or type your essay, report, or list here to count words and clean formatting..."></textarea>
+                <div class="tool-btn-bar">
+                  <button type="button" class="btn-mini" data-text-op="upper">UPPERCASE</button>
+                  <button type="button" class="btn-mini" data-text-op="lower">lowercase</button>
+                  <button type="button" class="btn-mini" data-text-op="title">Title Case</button>
+                  <button type="button" class="btn-mini" data-text-op="sentence">Sentence case</button>
+                  <button type="button" class="btn-mini" data-text-op="spaces">Clean Spaces</button>
+                  <button type="button" class="btn-mini" data-text-op="dedupe">Remove Duplicate Lines</button>
+                  <button type="button" class="btn-mini btn-mini-emerald" data-text-op="copy">Copy Text</button>
+                  <button type="button" class="btn-mini btn-outline" data-text-op="clear">Clear</button>
+                </div>
+                <p class="wb-msg" id="a6-text-status" aria-live="polite"></p>
+              </div>
+
+              <!-- A6 CSV <-> JSON + SHA-256 -->
+              <div class="subtab-panel" id="a6-data" hidden>
+                <div class="wb-two-col">
+                  <div class="wb-col-main">
+                    <div class="control-box">
+                      <div class="wb-queue-head">
+                        <h4>CSV &harr; JSON Converter &amp; Table Preview</h4>
+                        <label class="btn-mini btn-outline file-inline-btn" for="a6-data-file">
+                          Load .csv / .json
+                          <input type="file" id="a6-data-file" class="sr-input" accept=".csv,.json,text/csv,application/json">
+                        </label>
+                      </div>
+                      <textarea id="a6-data-input" class="wb-textarea wb-mono" rows="5" placeholder="Name,Course,Year&#10;Maria Santos,BSCS,3&#10;Jose Reyes,BSIT,4"></textarea>
+                      <div class="tool-btn-bar">
+                        <button type="button" class="btn-mini btn-mini-emerald" id="a6-csv-to-json">CSV &rarr; JSON</button>
+                        <button type="button" class="btn-mini btn-mini-magenta" id="a6-json-to-csv">JSON &rarr; CSV</button>
+                        <button type="button" class="btn-mini" id="a6-data-copy">Copy Output</button>
+                        <button type="button" class="btn-mini" id="a6-data-dl">Download Output</button>
+                      </div>
+                      <textarea id="a6-data-output" class="wb-textarea wb-mono" rows="5" readonly placeholder="Converted JSON or CSV appears here..."></textarea>
+                      <p class="wb-msg" id="a6-data-status" aria-live="polite"></p>
+                      <div id="a6-data-table-wrap" class="data-table-wrap"></div>
+                    </div>
+                  </div>
+
+                  <div class="wb-col-side">
+                    <div class="control-box">
+                      <h4>File SHA-256 Checksum</h4>
+                      <label class="dropzone dropzone-compact" id="a6-hash-drop" for="a6-hash-input">
+                        <input type="file" id="a6-hash-input" class="sr-input">
+                        <span class="dropzone-icon" aria-hidden="true">#</span>
+                        <strong>Drop any file to compute SHA-256</strong>
+                        <span class="dropzone-sub">Uses browser Web Crypto API (crypto.subtle)</span>
+                      </label>
+                      <div class="field-group">
+                        <label for="a6-hash-output">SHA-256 Digest (Hex)</label>
+                        <input type="text" id="a6-hash-output" class="wb-input wb-mono" readonly placeholder="Drop a file above...">
+                      </div>
+                      <button type="button" class="btn btn-emerald btn-block" id="a6-hash-copy" disabled>
+                        <span>Copy SHA-256 Hash</span>
+                      </button>
+                      <div class="field-group">
+                        <label for="a6-hash-verify">Verify Against Expected Hash (optional)</label>
+                        <input type="text" id="a6-hash-verify" class="wb-input wb-mono" placeholder="Paste expected SHA-256 to compare" autocomplete="off">
+                      </div>
+                      <p class="wb-msg" id="a6-hash-status" aria-live="polite"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aisles-section" id="aisles">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <h2>Six convenience aisles. Click any aisle to launch live.</h2>
+            <p>Browse the complete on-device toolkit. Filter by aisle or click any card to jump straight into the live browser workbench above.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter toolkit aisles">
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All Aisles</button>
+            <button type="button" class="filter-pill" data-filter="01" aria-pressed="false">01 Make PDF</button>
+            <button type="button" class="filter-pill" data-filter="02" aria-pressed="false">02 PDF Toolkit</button>
+            <button type="button" class="filter-pill" data-filter="03" aria-pressed="false">03 Compress</button>
+            <button type="button" class="filter-pill" data-filter="04" aria-pressed="false">04 PH ID &amp; Scan</button>
+            <button type="button" class="filter-pill" data-filter="05" aria-pressed="false">05 EXIF &amp; Convert</button>
+            <button type="button" class="filter-pill" data-filter="06" aria-pressed="false">06 Desk &amp; Study</button>
+          </div>
+        </div>
+
+        <div class="aisle-grid" id="aisle-grid">
+          <article class="aisle-card is-clickable" data-aisle="01" data-launch-aisle="01" tabindex="0" role="button" aria-label="Open Aisle 01 Make PDF in live workbench">
+            <div class="aisle-card-top">
+              <span class="aisle-pill pill-crimson">AISLE 01</span>
+              <span class="shelf-tag">18+ FORMATS</span>
+            </div>
+            <h3>Make PDF Counter</h3>
+            <p>Combine photos and documents (JPG, PNG, WebP, DOCX, XLSX, PPTX, ODT, EPUB, RTF, MD, CSV, JSON, TXT) into A4, Letter, Legal, or PH Long Bond PDFs.</p>
+            <ul class="aisle-bullets">
+              <li>Appends &amp; reorders multiple files cleanly</li>
+              <li>Optional footer page numbers</li>
+            </ul>
+            <span class="aisle-launch-cue">Open Live Tool &uarr;</span>
+          </article>
+
+          <article class="aisle-card is-clickable" data-aisle="02" data-launch-aisle="02" tabindex="0" role="button" aria-label="Open Aisle 02 PDF Toolkit in live workbench">
+            <div class="aisle-card-top">
+              <span class="aisle-pill pill-orange">AISLE 02</span>
+              <span class="shelf-tag">MERGE &amp; SPLIT</span>
+            </div>
+            <h3>PDF Toolkit</h3>
+            <p>Merge multiple PDFs, extract specific page ranges, rotate sideways scans, or add diagonal watermarks and page numbers locally.</p>
+            <ul class="aisle-bullets">
+              <li>Custom page ranges like <code>1-3, 5</code></li>
+              <li>Zero cloud queue or file size paywalls</li>
+            </ul>
+            <span class="aisle-launch-cue">Open Live Tool &uarr;</span>
+          </article>
+
+          <article class="aisle-card is-clickable" data-aisle="03" data-launch-aisle="03" tabindex="0" role="button" aria-label="Open Aisle 03 Smart Photo Compressor in live workbench">
+            <div class="aisle-card-top">
+              <span class="aisle-pill pill-emerald">AISLE 03</span>
+              <span class="shelf-tag">PORTAL READY</span>
+            </div>
+            <h3>Smart Photo Compressor</h3>
+            <p>Shrink heavy photos to exact KB caps (&le;200KB, &le;500KB, &le;1MB, &le;2MB, or custom KB) with live savings metrics and batch ZIP export.</p>
+            <ul class="aisle-bullets">
+              <li>Adaptive downscaling + JPEG binary search</li>
+              <li>Single JPEG or multi-photo .ZIP download</li>
+            </ul>
+            <span class="aisle-launch-cue">Open Live Tool &uarr;</span>
+          </article>
+
+          <article class="aisle-card is-clickable" data-aisle="04" data-launch-aisle="04" tabindex="0" role="button" aria-label="Open Aisle 04 PH ID Photo and Doc Scan in live workbench">
+            <div class="aisle-card-top">
+              <span class="aisle-pill pill-magenta">AISLE 04</span>
+              <span class="shelf-tag">4R PRINT SHEET</span>
+            </div>
+            <h3>PH ID Photo &amp; Doc Scan</h3>
+            <p>Format 1&times;1, 2&times;2, and PH Passport IDs for digital portals or 4R/A4 print sheets with crop marks, plus enhance receipts and whiteboards.</p>
+            <ul class="aisle-bullets">
+              <li>Digital &le;200KB JPG + 4R PNG/PDF &amp; A4 PDF</li>
+              <li>Auto Contrast, Crisp B&amp;W &amp; Whiteboard filters</li>
+            </ul>
+            <span class="aisle-launch-cue">Open Live Tool &uarr;</span>
+          </article>
+
+          <article class="aisle-card is-clickable" data-aisle="05" data-launch-aisle="05" tabindex="0" role="button" aria-label="Open Aisle 05 Photo Details and Converter in live workbench">
+            <div class="aisle-card-top">
+              <span class="aisle-pill pill-crimson">AISLE 05</span>
+              <span class="shelf-tag">EXIF CLEAN</span>
+            </div>
+            <h3>Photo Details &amp; Converter</h3>
+            <p>Inspect hidden JPEG EXIF camera model, date, and GPS coordinates, strip metadata before sharing, or batch convert and resize to JPG/PNG/WebP.</p>
+            <ul class="aisle-bullets">
+              <li>GPS privacy warning &amp; one-tap scrubber</li>
+              <li>Batch format converter with max-width resize</li>
+            </ul>
+            <span class="aisle-launch-cue">Open Live Tool &uarr;</span>
+          </article>
+
+          <article class="aisle-card is-clickable" data-aisle="06" data-launch-aisle="06" tabindex="0" role="button" aria-label="Open Aisle 06 Desk and Study Counter in live workbench">
+            <div class="aisle-card-top">
+              <span class="aisle-pill pill-orange">AISLE 06</span>
+              <span class="shelf-tag">4-IN-1 DESK</span>
+            </div>
+            <h3>Desk &amp; Study Counter</h3>
+            <p>Generate offline QR codes (URL, Wi-Fi, vCard, Email), pack or unpack ZIPs, count &amp; clean essay text, convert CSV&harr;JSON, and verify SHA-256 hashes.</p>
+            <ul class="aisle-bullets">
+              <li>Zero dynamic tracking QR links</li>
+              <li>Live table preview &amp; Web Crypto SHA-256</li>
+            </ul>
+            <span class="aisle-launch-cue">Open Live Tool &uarr;</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy-section" id="privacy">
+      <div class="container privacy-grid">
+        <div class="privacy-copy">
+          <h2>Private by architecture, not just a policy.</h2>
+          <p>Dali/11 runs natively on Android &amp; Windows and 100% client-side in your browser. Every file you open is processed directly on your device's CPU and memory. There is no upload API, no account database, and no server waiting for your documents.</p>
+          <p>Turn on Airplane Mode after loading — every single aisle keeps working at full speed.</p>
+        </div>
+
+        <div class="receipt" aria-label="Thermal Privacy Receipt">
+          <div class="receipt-head">
+            <strong>DALI/11 COUNTER RECEIPT</strong>
+            <span>24/7 LOCAL-FIRST GUARANTEE</span>
+          </div>
+          <dl class="receipt-lines">
+            <div class="receipt-row">
+              <dt>APP &amp; WEB COST</dt>
+              <dd class="num">&#8369;0.00</dd>
+            </div>
+            <div class="receipt-row">
+              <dt>DATA UPLOADED</dt>
+              <dd class="num">0 KB</dd>
+            </div>
+            <div class="receipt-row">
+              <dt>ACCOUNTS REQUIRED</dt>
+              <dd class="num">0</dd>
+            </div>
+            <div class="receipt-row">
+              <dt>ON-DEVICE PROCESSING</dt>
+              <dd class="num">100%</dd>
+            </div>
+            <div class="receipt-row">
+              <dt>ADS &amp; WATERMARKS</dt>
+              <dd class="num">NONE</dd>
+            </div>
+          </dl>
+          <div class="receipt-foot">
+            <span class="shelf-tag">VERIFIED LOCAL</span>
+            <span>FILES NEVER LEAVE YOUR DEVICE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="download-section" id="download">
+      <div class="container">
+        <div class="download-banner">
+          <div class="download-copy">
+            <h2>Want native speed &amp; offline video compression?</h2>
+            <p>Install the native Android or Windows app directly from GitHub Releases. No account, no subscription, and works even with zero internet.</p>
+            <p class="build-note">Self-published v1.1.0 builds (not yet store-signed). Review release notes before installing.</p>
+          </div>
+          <div class="download-buttons">
+            <a class="btn btn-emerald btn-cta" href="https://github.com/sanplawir/dali11-releases/releases/latest/download/Dali11-Android.apk">
+              <span class="btn-stack">
+                <strong>Download Android APK</strong>
+                <small>Android 7.0+ &middot; v1.1.0</small>
+              </span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+            </a>
+            <a class="btn btn-magenta btn-cta" href="https://github.com/sanplawir/dali11-releases/releases/latest/download/Dali11-Windows-x64.zip">
+              <span class="btn-stack">
+                <strong>Download Windows x64</strong>
+                <small>Windows 10/11 64-bit portable ZIP &middot; v1.1.0</small>
+              </span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer><a class="brand" href="#top"><img src="icon.svg" alt="" width="32" height="32"><b>Dali<span>/</span>11</b></a><small>Useful little things, made easy.</small><small>© <span id="year"></span> Dali/11</small></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#main">
+        <img src="icon.svg" alt="" width="30" height="30">
+        <span class="brand-wordmark">Dali<span class="brand-slash">/</span><span class="brand-eleven">11</span></span>
+      </a>
+      <p>100% offline everyday file utilities for Web, Android &amp; Windows.</p>
+      <p class="footer-copy">&copy; <span id="year"></span> Dali/11</p>
+    </div>
+  </footer>
+
+  <script src="vendor/pdf-lib.min.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="vendor/qrcode.min.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="tools.js" defer></script>
 </body>
 </html>
-
